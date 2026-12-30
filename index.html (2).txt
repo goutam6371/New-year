@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 ❤️ Dipti ( Lela )i</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Georgia,serif;
+  background:linear-gradient(135deg,#16001f,#51002d,#19002d);
+  color:white;
+  text-align:center;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+.container{
+  padding:55px 20px;
+  max-width:650px;
+  margin:auto;
+}
+
+.heart{
+  font-size:65px;
+  animation:beat 1s infinite;
+}
+
+@keyframes beat{
+  50%{transform:scale(1.3)}
+}
+
+h1{
+  color:#ffb6d9;
+  font-size:36px;
+  margin:20px 0;
+  text-shadow:0 0 20px #ff0080;
+}
+
+.name{
+  font-size:55px;
+  color:#ffd700;
+  text-shadow:0 0 20px #ff69b4;
+  font-style:italic;
+}
+
+.year{
+  font-size:65px;
+  color:#ffd700;
+  margin:20px;
+}
+
+.message{
+  background:rgba(255,255,255,.09);
+  border:1px solid #ff80bd;
+  border-radius:20px;
+  padding:25px;
+  line-height:1.9;
+  margin:25px 0;
+  box-shadow:0 0 25px #ff149455;
+}
+
+button{
+  background:linear-gradient(45deg,#ff0066,#ff69b4);
+  color:white;
+  border:none;
+  padding:14px 25px;
+  border-radius:30px;
+  font-size:17px;
+  margin:10px;
+  cursor:pointer;
+  box-shadow:0 0 15px #ff69b4;
+}
+
+button:active{
+  transform:scale(.95);
+}
+
+#surprise{
+  display:none;
+  color:#ffd700;
+  font-size:23px;
+  line-height:1.8;
+  margin-top:25px;
+  animation:fade 2s;
+}
+
+@keyframes fade{
+  from{opacity:0}
+  to{opacity:1}
+}
+
+.particle{
+  position:fixed;
+  top:-20px;
+  animation:fall linear infinite;
+  pointer-events:none;
+}
+
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(360deg)}
+}
+
+footer{
+  margin-top:40px;
+  color:#ffb6d9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="heart">❤️</div>
+
+<h1>Happy New Year</h1>
+
+<div class="year">2027 ✨</div>
+
+<p style="font-size:20px">To My Special Person</p>
+
+<div class="name">Anarkali ❤️</div>
+
+<div class="message">
+🌹 Meri Pyari Anarkalii 🌹<br><br>
+
+Men janta hun men tumhe bahut hurt kiya hun, par jab jab tumhe mere bajah se hurt hui he tab men mujhko bahut kosta tha. Par sach men men tumhe mera pyar kabhi dikha nahi pai par sach men bahut pyar karta hun tumhe. Isliye maf kardena mujhe 🙏🏻🥺 men tumhe samajh nahi pai kabhi bhi. ❤️<br><br>
+
+May this new year tumhare liye happiness rahega men asa nahi bolraha hun kunki jab jab ase bolta hun to tum bahut dukh pate ho 🥺. Prabhu kare tumhe is year men khus de or jo bhagvan ki marji wo karen. Jay Shree Jagannath 🙏🏻🥰<br><br>
+
+Or mere taraf se tum is sal hi nahi har din khus raho kuch bhi ho. 
+
+I Love You So Much 🥺💕
+Sorry Forgive me; I couldn't bring you happiness, but I love you very much. ( କ୍ଷମା ମୁ ତୋତେ ଖୁସି ଦେଇପରିଲିନି କିନ୍ତୁ ମୁଁ ବହୁତ୍ ଭଲ ପାଏ ତୋତେ ).
+</div>
+
+<button onclick="showLove()">
+🎁 Open Your Surprise
+</button>
+
+<div id="surprise">
+I LOVE YOU ANARKALI❤️<br>
+You are my favourite person! 🥹<br>
+Forever Yours ♾️
+</div>
+
+<br><br>
+
+<button onclick="celebrate()">
+🎆 Celebrate 2027
+</button>
+
+<footer>
+Made with ❤️ Just for Dipti<br>
+✨ Happy New Year 2027 ✨
+</footer>
+
+</div>
+
+<script>
+function showLove(){
+  document.getElementById("surprise").style.display="block";
+  for(let i=0;i<35;i++){
+    createHeart();
+  }
+}
+
+function createHeart(){
+  const heart=document.createElement("div");
+  heart.innerHTML=["❤️","💖","💕","✨","🌹"][Math.floor(Math.random()*5)];
+  heart.className="particle";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.fontSize=(15+Math.random()*25)+"px";
+  heart.style.animationDuration=(3+Math.random()*4)+"s";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),7000);
+}
+
+function celebrate(){
+  for(let i=0;i<70;i++){
+    createHeart();
+  }
+}
+
+setInterval(createHeart,500);
+</script>
+
+</body>
+</html>
